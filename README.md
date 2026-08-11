@@ -19,8 +19,8 @@ I build software and the platforms used to deploy and operate it.
 - Java
 - C#
 - Python
-- Go
-- TypeScript
+- JavaScript
+- PHP
 
 ### DevOps
 - Docker
@@ -31,7 +31,6 @@ I build software and the platforms used to deploy and operate it.
 
 ### Cloud
 - AWS
-- Azure
 
 ### Observability
 - Prometheus
