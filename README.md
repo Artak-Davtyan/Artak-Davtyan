@@ -1,16 +1,43 @@
 ## Hi there 👋
 
-<!--
-**Artak-Davtyan/Artak-Davtyan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build software and the platforms used to deploy and operate it.
 
-Here are some ideas to get you started:
+## Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Software Engineering
+- DevOps
+- Cloud Infrastructure
+- Kubernetes
+- CI/CD
+- Infrastructure as Code
+- Observability
+- Automation
+
+## Tech Stack
+
+### Software Development
+- Java
+- C#
+- Python
+- Go
+- TypeScript
+
+### DevOps
+- Docker
+- Kubernetes
+- Terraform
+- GitHub Actions
+- GitLab CI
+
+### Cloud
+- AWS
+- Azure
+
+### Observability
+- Prometheus
+- Grafana
+- OpenTelemetry
+
+## Selected Projects
+
+Projects will be added here.
