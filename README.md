@@ -6,23 +6,18 @@ I build software and the platforms used to deploy and operate it.
 
 - Software Engineering
 - DevOps
-- Cloud Infrastructure
-- Kubernetes
-- CI/CD
-- Infrastructure as Code
-- Observability
-- Automation
 
 ## Tech Stack
 
 ### Software Development
+
 - Java
-- C#
 - Python
 - JavaScript
 - PHP
 
 ### DevOps
+
 - Docker
 - Kubernetes
 - Terraform
@@ -30,12 +25,8 @@ I build software and the platforms used to deploy and operate it.
 - GitLab CI
 
 ### Cloud
-- AWS
 
-### Observability
-- Prometheus
-- Grafana
-- OpenTelemetry
+- AWS
 
 ## Selected Projects
 
