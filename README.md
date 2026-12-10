@@ -21,7 +21,6 @@ I build software and the platforms used to deploy and operate it.
 - Docker
 - Kubernetes
 - Terraform
-- GitHub Actions
 - GitLab CI
 
 ### Cloud
